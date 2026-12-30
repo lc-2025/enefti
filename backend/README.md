@@ -1,6 +1,6 @@
 # eNeFTi — Backend
 
-NFT e-commerce API server built with **Node.js**, **Express 4**, **Apollo Server 4 (GraphQL)**, **TypeScript 5.9**, and **MongoDB Atlas (Mongoose 8)**.
+Digital asset e-commerce API server built with **Node.js**, **Express 4**, **Apollo Server 4 (GraphQL)**, **TypeScript 5.9**, and **MongoDB Atlas (Mongoose 8)**.
 
 [![eNeFTi CI](https://github.com/lc-2025/enefti/actions/workflows/ci.yml/badge.svg)](https://github.com/lc-2025/enefti/actions/workflows/ci.yml)
 [![eNeFTi CD](https://github.com/lc-2025/enefti/actions/workflows/cd.yml/badge.svg)](https://github.com/lc-2025/enefti/actions/workflows/cd.yml)
@@ -17,7 +17,7 @@ The **eNeFTi Backend** exposes dual **GraphQL** and **REST** APIs to manage digi
 
 - **Dual API Layer (GraphQL & REST):** Serves typed GraphQL queries and mutations via **Apollo Server 4** (`/graphql`) alongside versioned REST endpoints (`/docs/rest`) documented with **Swagger UI**.
 - **Production-Hardened Express Middleware:** Enforces security and performance best practices using **Helmet**, **CORS**, **express-rate-limit**, **express-mongo-sanitize**, **Joi** payload validation, and **compression**.
-- **Automated Catalog Seeding:** Includes a TypeScript seeding pipeline (`src/seed.ts`) integrated with the **CoinGecko API** to populate the database with 100 realistic NFT product records.
+- **Automated Catalog Seeding:** Includes a TypeScript seeding pipeline (`src/seed.ts`) integrated with the **CoinGecko API** to populate the database with 100 realistic digital asset product records.
 - **Containerized Cloud Delivery:** Built with **Docker / Docker Compose**, published to **GitHub Container Registry (GHCR)**, and deployed to **Render** via automated GitHub Actions workflows.
 
 ---
@@ -64,7 +64,7 @@ Configure the MongoDB connection string, CORS origins, rate-limit thresholds, an
 
 ### Database Seeding
 
-Populate a MongoDB cluster with 100 mocked NFT records generated via [src/seed.ts](./src/seed.ts) using the [CoinGecko API](https://www.coingecko.com/en/api):
+Populate a MongoDB cluster with 100 realistic digital asset product records generated via [src/seed.ts](./src/seed.ts) using the [CoinGecko API](https://www.coingecko.com/en/api):
 
 ```bash
 npm run seed
