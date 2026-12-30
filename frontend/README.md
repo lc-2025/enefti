@@ -1,6 +1,6 @@
 # eNeFTi — Frontend
 
-NFT e-commerce storefront application built with **Next.js 16**, **React 19**, **TypeScript 5.9**, **Apollo GraphQL**, **Redux Toolkit**, and **Tailwind CSS v4**.
+Full-stack GraphQL & real-time digital asset storefront application built with **Next.js 16**, **React 19**, **TypeScript 5.9**, **Apollo GraphQL**, **Redux Toolkit**, and **Tailwind CSS v4**.
 
 [![eNeFTi CI](https://github.com/lc-2025/enefti/actions/workflows/ci.yml/badge.svg)](https://github.com/lc-2025/enefti/actions/workflows/ci.yml)
 [![eNeFTi CD](https://github.com/lc-2025/enefti/actions/workflows/cd.yml/badge.svg)](https://github.com/lc-2025/enefti/actions/workflows/cd.yml)
@@ -14,7 +14,7 @@ NFT e-commerce storefront application built with **Next.js 16**, **React 19**, *
 
 ## Overview
 
-The **eNeFTi Frontend** provides a responsive digital collectibles storefront that connects to the dedicated GraphQL/REST backend API to browse paginated NFT catalogs, filter assets, manage persistent cart and wishlist state, and complete simulated checkout flows.
+The **eNeFTi Frontend** provides a responsive digital collectibles storefront that connects to the dedicated GraphQL/REST backend API to browse paginated digital asset catalogs, filter assets, manage persistent cart and wishlist state, and complete simulated checkout flows.
 
 ### Core Capabilities
 
