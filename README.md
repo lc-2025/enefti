@@ -1,6 +1,6 @@
 # eNeFTi
 
-NFT e-commerce storefront and digital asset platform built with **Next.js**, **React**, **TypeScript**, **GraphQL**, and **Node.js** in an **NPM Workspaces** monorepo.
+Full-stack GraphQL & real-time digital asset storefront built with **Next.js**, **React**, **TypeScript**, **GraphQL**, and **Node.js** in an **NPM Workspaces** monorepo (Technical Architecture Demo).
 
 [![eNeFTi CI](https://github.com/lc-2025/enefti/actions/workflows/ci.yml/badge.svg)](https://github.com/lc-2025/enefti/actions/workflows/ci.yml)
 [![eNeFTi CD](https://github.com/lc-2025/enefti/actions/workflows/cd.yml/badge.svg)](https://github.com/lc-2025/enefti/actions/workflows/cd.yml)
@@ -15,11 +15,11 @@ NFT e-commerce storefront and digital asset platform built with **Next.js**, **R
 
 ## Overview
 
-**eNeFTi** is an end-to-end digital collectibles storefront enabling users to browse paginated NFT catalogs, filter assets by price and ownership, manage persistent wishlists and shopping carts, and simulate checkout flows with persisted purchase history.
+**eNeFTi** is an end-to-end digital collectibles storefront enabling users to browse paginated digital asset catalogs, filter assets by price and ownership, manage persistent wishlists and shopping carts, and simulate checkout flows with persisted purchase history.
 
 ### Core Capabilities
 
-- **Catalog Discovery & Filtering:** Browse paginated digital asset listings, inspect token details, search tokens by name, and filter inventory by price range and ownership status.
+- **Catalog Discovery & Filtering:** Browse paginated digital asset listings, inspect item metadata, search listings by name, and filter inventory by price range and ownership status.
 - **Persistent Cart, Wishlist & Checkout Simulation:** Maintain wishlist and cart state across sessions, execute simulated checkout transactions, and review persisted purchase history in **MongoDB Atlas**.
 - **Dual API Layer (GraphQL & REST):** Powered by **Apollo GraphQL** and **Express** to serve structured catalog queries and transactional mutations alongside documented REST endpoints.
 - **Adaptive UI & Motion:** Responsive interface built with **Next.js**, **TailwindCSS**, **Headless UI**, and **Motion**, supporting automatic system-detected Light and Dark themes.
@@ -96,7 +96,5 @@ All root scripts orchestrate workspace tasks via NPM Workspaces:
 ## Copyright & Disclaimer
 
 **All Rights Reserved (`UNLICENSED`).** The source code in this repository is the original work of the author and is published solely for portfolio demonstration and technical evaluation purposes. No license is granted for commercial use, redistribution, or derivative works.
-
-All third-party trademarks, logos, digital asset artwork, and external API references displayed in the application or preview media belong to their respective owners. The author claims no ownership or affiliation with those entities.
 
 All third-party trademarks, logos, digital asset artwork, and external API references displayed in the application or preview media belong to their respective owners. The author claims no ownership or affiliation with those entities.
